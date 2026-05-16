@@ -1,0 +1,14 @@
+# YOLO and datasets
+runs/
+datasets/
+datasets_balanced/
+imge dataset/
+.ultralytics/
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/

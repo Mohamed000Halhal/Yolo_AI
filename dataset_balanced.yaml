@@ -1,0 +1,14 @@
+# مسار جذر مجموعة البيانات (YOLOv8 / Ultralytics)
+path: D:/rust/yolo/datasets_balanced
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: metal
+  1: plastic
+  2: paper
+  3: other
+
+nc: 4
